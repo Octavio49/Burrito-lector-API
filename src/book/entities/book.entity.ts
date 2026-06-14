@@ -27,7 +27,7 @@ export class Book {
     genre!: Genre;
 
     @ApiProperty({ example: "A novel set in the Roaring Twenties, exploring themes of wealth, love, and the American Dream.", description: "Book's synopsis" })
-    @Column()
+    @Column({ type: 'text' })
     synopsis!: string;
 
     @ApiProperty({ example: 'portadas/libro-1.jpg', description: "Book's cover image path", required: false })

@@ -11,7 +11,7 @@ export class Review {
     id!: number;
 
     @ApiProperty({ example: "Great book!", description: "Review's content" })
-    @Column()
+    @Column({ type: 'text' })
     content!: string;
 
     @ApiProperty({ example: 5, description: "Review's rating" })
