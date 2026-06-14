@@ -32,7 +32,7 @@ export class AuthService {
     const user = this.userRepo.create({
     ...createUserDto,
     password: hashPassword,
-    role: Role.USER
+    role: Role.ADMIN
     });
     return this.userRepo.save(user)
   }
